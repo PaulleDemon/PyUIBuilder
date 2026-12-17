@@ -1,303 +1,228 @@
-
-<p align="center"><img src="./repo-assets/logo/PyUi.png" alt="font tester logo" width="100" height="100"></p>
-
 <p align="center">
- <h1> PyUIBuilder - Python GUI Builder
-</h1>
+  <img src="./repo-assets/logo/PyUi.png" alt="PyUiBuilder logo" width="96" height="96">
 </p>
 
-Build python GUIs like Canva
+<h1 align="center">PyUiBuilder</h1>
 
-<!-- <p align="center">
-    <a href="https://twitter.com/share?url=https://github.com/PaulleDemon/PyUIBuilder&text=Check out PyUIBuilder tool">
-        <img src="./repo-assets/share/1.png" height="35" />
-    </a>
-    <a href="https://www.reddit.com/submit?url=https://github.com/PaulleDemon/PyUIBuilder&title=Check out PyUIBuilder tool">
-        <img src="./repo-assets/share/4.png" height="35" />
-    </a>
-    <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://github.com/**PaulleDemon**/PyUIBuilder&title=check out PyUIBuilder tool">
-        <img src="./repo-assets/share/2.png" height="35" />
-    </a>
-    <a href="https://youtube.com/">
-Build Python GUI's with ease of Drag and drop builders.
-        <img src="./repo-assets/share/3.png" height="35" />
-    </a>
-</p> -->
+<p align="center">
+  <b>Build Python GUIs like Canva.</b><br>
+  Drag and drop a design, get clean Python code for Tkinter, CustomTkinter or PySide.
+</p>
 
+<p align="center">
+  <a href="https://pyuibuilder.com"><b>Try it free</b></a> ·
+  <a href="https://docs.pyuibuilder.com/">Docs</a> ·
+  <a href="https://pyuibuilder.com/script-to-gui">Script to GUI</a> ·
+  <a href="https://about.pyuibuilder.com/#pricing">Get the desktop app</a> ·
+  <a href="https://discord.gg/dHXjrrCA7G">Discord</a>
+</p>
 
+<p align="center">
+  <a href="https://www.producthunt.com/posts/pyui-builder?embed=true&utm_source=badge-top-post-badge&utm_medium=badge&utm_souce=badge-pyui&#0045;builder" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=949514&theme=light&period=daily&t=1744818177482" alt="PyUI Builder on Product Hunt" width="220"></a>
+</p>
 
-<a href="https://www.producthunt.com/posts/pyui-builder?embed=true&utm_source=badge-top-post-badge&utm_medium=badge&utm_souce=badge-pyui&#0045;builder" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=949514&theme=light&period=daily&t=1744818177482" alt="PyUI&#0032;Builder - Build&#0032;Python&#0032;GUIs&#0032;like&#0032;Canva | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a>
-
-
-
-
+<p align="center">
+  <img src="./repo-assets/readme/app-builder.png" alt="PyUiBuilder: a CustomTkinter sales dashboard on the canvas, with its Python code beside it" width="100%">
+</p>
 
 https://github.com/user-attachments/assets/0bfcf560-cf1d-4ffd-852c-6506fdd5fe66
 
-
-
-
-<!-- https://github.com/user-attachments/assets/ac91aa98-843d-4578-b646-88e66bc113de -->
-
-<sub>**Don't like background music? feel free to mute it**</sub>
-
-<br>
+> [!NOTE]
+> Development now happens in a private repo and the app is updated all the time.
+> See [what's new](https://scrawny-droplet-e97.notion.site/Pyuibuilder-What-s-new-25845dc1685b80a2a802e6f3943085f1) and the [roadmap](https://scrawny-droplet-e97.notion.site/PyUIBuilder-Roadmap-21e45dc1685b8092a47ed4c9f333233c).
 
 ---
-> [!IMPORTANT]
-> **Note**: The project is now being maintained in a private repo, and is being continuously updated
-> 
----
-## Try PyUIBuilder
-**Try it** [PyUIBuilder](https://pyuibuilder.com)
 
-**Try script to GUI converter** [Pyuibuilder - Python to GUI converter](https://pyuibuilder.com/script-to-gui)
+## How it works
 
-**About** [About PyUiBuilder](https://about.pyuibuilder.com)
-
-[PyuiBuilder - Python GUI Builder](https://pyuibuilder.com/python-gui-builder)
-
-**Roadmap:** You can check whats upcoming on [Roadmap](https://scrawny-droplet-e97.notion.site/PyUIBuilder-Roadmap-21e45dc1685b8092a47ed4c9f333233c)
-
-**What's new:** You can check what's new [here](https://scrawny-droplet-e97.notion.site/Pyuibuilder-What-s-new-25845dc1685b80a2a802e6f3943085f1)
-
+1. **Pick a framework:** Tkinter, CustomTkinter or PySide.
+2. **Drag and drop widgets**, or start from a template.
+3. **Export the code.** You get plain Python and a `requirements.txt`, ready to run or build into an `.exe`.
 
 ## Features
 
-While there are a lot of features, here are few you need to know.
+| | |
+|---|---|
+| 🧩 **Three frameworks** | Tkinter, CustomTkinter and PySide (Qt), from one builder |
+| 🎨 **Ready-made templates** | Dashboards, players, trackers and forms you can open and edit |
+| 📊 **Charts and science plots** | 16 chart types, from bar and pie to 3D surfaces, made with matplotlib and seaborn |
+| 📐 **Real layouts** | Flex, grid and absolute positioning ([docs](https://docs.pyuibuilder.com/)) |
+| 🔌 **Third-party widgets** | Maps, tables, gauges, calendars, video, camera, web views and more |
+| 🐍 **Script to GUI** | Turn an existing Python script into an app with a UI |
+| 📦 **Build an exe** | Package your app straight from the desktop app |
+| 🤖 **AI agent** | Let an AI agent (via MCP) build and change designs on your canvas while you watch |
+| 🖼️ **Your own assets** | Upload images, fonts and audio and use them in your design |
 
-* Framework agnostic - Can outputs code in multiple frameworks.
-* Pre-built UI widgets
-* Plugins to extend 3rd party UI libraries
-* Supports layout managers, such as flex, grid and absolute positioning [read docs](https://docs.pyuibuilder.com/)
-* Generates python Code.
-* Support to upload local assets.
-* Generates requirements.txt file when needed
-* **Build Python exe [new]**
-* **Turn Python scripts to GUI [new]**
+## Templates
 
-**Funding development:**
-<br>
-I am Paul, a solo-developer, which means I work on this project all by myself from design to coding to maintaing the project. 
-<br/>
-<br/>
-so, if you'd like to support the development, you can [purchase a license](https://about.pyuibuilder.com/#pricing) with a one time payment, for a limited time, which will give you instant access to all the premium features
-for life.  Thank you for your support! appreciate it very much
-<br/>
-<br/>
-Best,
-<br/>
-Paul
+Start from a finished app and make it yours. Click any template to open it in the builder.
 
-**Note:** premium features are being  added and maintained in private
+<p align="center">
+  <a href="https://pyuibuilder.com/?template=customtk-music-player"><img src="./repo-assets/readme/templates/music-player.png" alt="Music player template (CustomTkinter)" width="49%"></a>
+  <a href="https://pyuibuilder.com/?template=customtk-smart-home"><img src="./repo-assets/readme/templates/smart-home.png" alt="Smart home template (CustomTkinter)" width="49%"></a>
+</p>
+<p align="center"><sub><b>Music player</b> (CustomTkinter) &nbsp;·&nbsp; <b>Smart home</b> (CustomTkinter)</sub></p>
 
-## Table of contents
+<p align="center">
+  <a href="https://pyuibuilder.com/?template=pyside-project-board"><img src="./repo-assets/readme/templates/project-board.png" alt="Project board template (PySide)" width="49%"></a>
+  <a href="https://pyuibuilder.com/?template=pyside-mail"><img src="./repo-assets/readme/templates/mail.png" alt="Mail template (PySide)" width="49%"></a>
+</p>
+<p align="center"><sub><b>Project board</b> (PySide) &nbsp;·&nbsp; <b>Mail</b> (PySide)</sub></p>
 
-- [Docs - Getting started](#docs---getting-started)
-- [Features](#features)
-- [Supported Frameworks/Libraries](#supported-frameworkslibraries)
-- [Roadmap](#roadmap)
-- [License - Fund the development](#license---fund-the-development)
-- [Newsletter](#newsletter)
-    - [Keep yourself updated](#keep-yourself-updated)
-- [Tested on](#tested-on)
-- [FAQ](#faq)
-- [License Information](#license-information)
-    - [Web based Editor](#webbased-editor)
-    - [Electron App - Hobbyist License](#electron-app---hobbyist-license)
-    - [Electron App - Commercial License](#electron-app---commercial-license)
-- [Contributing](#contributing)
-- [Some of my other open-source](#some-of-my-other-open-source)
-- [Author](#author)
+<p align="center">
+  <a href="https://pyuibuilder.com/?template=customtk-weather-app"><img src="./repo-assets/readme/templates/weather-app.png" alt="Weather app template (CustomTkinter)" width="49%"></a>
+  <a href="https://pyuibuilder.com/?template=tkinter-machine-test-bench"><img src="./repo-assets/readme/templates/machine-test-bench.png" alt="Machine test bench template (Tkinter)" width="49%"></a>
+</p>
+<p align="center"><sub><b>Weather app</b> (CustomTkinter) &nbsp;·&nbsp; <b>Machine test bench</b> (Tkinter)</sub></p>
 
+### More templates
 
-## Resources
-1. Youtube - [PyUibuilder playlist](https://youtube.com/playlist?list=PL0VamwghCfX-KXtGKGLak-C_-Jcx_eOiK&si=vnVr8vdU_JkIEL2f)
-2. [Creating sign up form Blog](https://medium.com/python-in-plain-english/create-tkinter-guis-using-tkinter-gui-builder-pyuibuilder-a7422489c55e)
-3. [Discord Invite](https://discord.gg/dHXjrrCA7G)
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://pyuibuilder.com/?template=customtk-login-screen"><img src="./repo-assets/readme/templates/login-screen.png" alt="Login screen template (CustomTkinter)"></a><br><b>Login screen</b><br><sub>CustomTkinter</sub></td>
+    <td align="center" width="33%"><a href="https://pyuibuilder.com/?template=customtk-chat-app"><img src="./repo-assets/readme/templates/chat-app.png" alt="Chat app template (CustomTkinter)"></a><br><b>Chat app</b><br><sub>CustomTkinter</sub></td>
+    <td align="center" width="33%"><a href="https://pyuibuilder.com/?template=customtk-finance-tracker"><img src="./repo-assets/readme/templates/finance-tracker.png" alt="Finance tracker template (CustomTkinter)"></a><br><b>Finance tracker</b><br><sub>CustomTkinter</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="https://pyuibuilder.com/?template=customtk-workout-stats"><img src="./repo-assets/readme/templates/ctk-workout-stats.png" alt="Workout stats template (CustomTkinter · Tkinter)"></a><br><b>Workout stats</b><br><sub>CustomTkinter · Tkinter</sub></td>
+    <td align="center" width="33%"><a href="https://pyuibuilder.com/?template=pyside-fitness-tracker"><img src="./repo-assets/readme/templates/fitness-tracker.png" alt="Fitness tracker template (PySide)"></a><br><b>Fitness tracker</b><br><sub>PySide</sub></td>
+    <td align="center" width="33%"><a href="https://pyuibuilder.com/?template=pyside-budget-planner"><img src="./repo-assets/readme/templates/budget-planner.png" alt="Budget planner template (PySide)"></a><br><b>Budget planner</b><br><sub>PySide</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="https://pyuibuilder.com/?template=tkinter-focus-timer"><img src="./repo-assets/readme/templates/focus-timer.png" alt="Focus timer template (Tkinter)"></a><br><b>Focus timer</b><br><sub>Tkinter</sub></td>
+    <td align="center" width="33%"><a href="https://pyuibuilder.com/?template=tkinter-notes"><img src="./repo-assets/readme/templates/notes.png" alt="Notes template (Tkinter)"></a><br><b>Notes</b><br><sub>Tkinter</sub></td>
+    <td align="center" width="33%"><a href="https://pyuibuilder.com/?template=tkinter-inventory-manager"><img src="./repo-assets/readme/templates/inventory-manager.png" alt="Inventory manager template (Tkinter)"></a><br><b>Inventory manager</b><br><sub>Tkinter</sub></td>
+  </tr>
+</table>
 
-## Docs - Getting started
-Read the docs on the [Docs page](https://docs.pyuibuilder.com/)
+Some templates need a premium license.
 
-## Example app
+## Charts and scientific plots
 
-<img src="./demos/sample.png" alt="demo" width="600">
+The **Charts** widget draws real matplotlib and seaborn charts. What you see on the canvas is what your app shows.
+Type your values, write a formula, or load a CSV or Excel file.
 
-**Output code generated for tkinter**
-```py
-# This code is generated by PyUIbuilder: https://github.com/PaulleDemon/PyUIBuilder
+<p align="center">
+  <img src="./repo-assets/readme/charts-window.png" alt="A 3D surface, a 3D scatter, a polar bar chart and a seaborn pair plot, designed in PyUiBuilder" width="100%">
+</p>
 
-import tkinter as tk
-from tktimepicker import AnalogPicker, AnalogThemes, constants
-import tkintermapview
+| Kind | Charts |
+|---|---|
+| **Everyday** | bar, horizontal bar, line, area, step, pie, donut, scatter |
+| **Statistics** | histogram, box, violin, heatmap, pair plot (seaborn) |
+| **Scientific** | 3D surface (from a formula like `sin(sqrt(x**2 + y**2))` or a grid), 3D scatter, polar bar |
 
-main = tk.Tk()
-main.config(bg="#332f2f")
-main.title("Main Window")
+Colour maps and colour bars, dark, light or app-matching themes, number formats, goal lines, legends and tooltips are all
+one click away. Each chart also gets an `update_<name>()` function, so your code can feed it live data.
 
-timepicker = AnalogPicker(parent=main, type=constants.HOURS12)
-timepicker_theme = AnalogThemes(timepicker)
-timepicker_theme.setNavyBlue()
-timepicker.place(x=80, y=145, width=250, height=350)
+## Supported frameworks
 
-map_viewer = tkintermapview.TkinterMapView(master=main)
-map_viewer.place(x=423, y=181, width=400, height=250)
+| Framework | Status |
+|---|---|
+| Tkinter | ✅ Supported |
+| CustomTkinter | ✅ Supported |
+| PySide (Qt) | ✅ Supported (premium) |
+| Kivy | 🚧 In progress |
 
-label = tk.Label(master=main, text="Sample text")
-label.config(bg="#E4E2E2", fg="#000")
-label.place(x=83, y=69, width=130, height=46)
+## Design on the left, code on the right
 
-button = tk.Button(master=main, text="Click me")
-button.config(bg="#65ff4a", fg="#0b0909")
-button.place(x=457, y=108, width=80, height=40)
+Every change on the canvas updates the Python code straight away. Add your own logic in the event handler editor, then
+run it, export it or build an `.exe`.
 
+<p align="center">
+  <img src="./repo-assets/readme/app-pyside.png" alt="A PySide kanban board in PyUiBuilder with its live Python code" width="100%">
+</p>
 
-main.mainloop() 
-```
-**Output produced tkinter (linux)**
+## Free vs premium
 
-<img src="./demos/demo-output.png" alt="demo" width="600">
+The web editor is free. A one-time license unlocks the desktop app and the premium features.
 
-Tkinter is OS dependent, output may vary based on OS.
+| | Free | Hobbyist | Commercial |
+|---|:---:|:---:|:---:|
+| Web editor, Tkinter and CustomTkinter | ✅ | ✅ | ✅ |
+| Desktop app (Windows, macOS, Linux) | | ✅ | ✅ |
+| Premium widgets and templates | | ✅ | ✅ |
+| Save and load designs, dark theme, local plugins | | ✅ | ✅ |
+| Live preview and exe builds | | ✅ | ✅ |
+| PySide (Qt) | | | ✅ |
+| Commercial use of the desktop app's code | | | ✅ |
+| Priority support and early access | | ✅ | ✅ |
 
-## 3 Easy steps.
-1. Select a UI library/framework.
-2. Drag and drop widgets.
-3. Generate and download the code.
+**[See prices and get a license →](https://about.pyuibuilder.com/#pricing)**
 
+<details>
+<summary><b>License details</b></summary>
 
-## Supported Frameworks/Libraries
+- **Web editor:** all code it generates is MIT licensed and can be used commercially.
+- **Desktop app, Hobbyist:** for students and hobbyists. Generated code is free for non-commercial use.
+- **Desktop app, Commercial:** for businesses and startups. Generated code can be used commercially.
 
-- [x] Tkinter 
-- [x] CustomTkinter 
-- [ ] Kivy (work in progress)
-- [ ] PySide (work in progress)
+</details>
 
-## Roadmap
-Here are some of the upcoming features.
-* Support for Event Handlers
-* Pyqt/PySide Support
-* **Downloadable Electron app** and more.
+## Learn more
 
-To learn more/ see upcoming features visit [roadmap](./roadmap.md)
- 
-To stay in loop, subscribe to the free [newsletter](https://tally.so/r/mVDY7N)
-
-## License - Fund the development
-
-Help fund development of this and upcoming projects by purchasing a one-time license.
-
-Purchasing License will give you discounted price and provide you access to more advance features, early access and more.
-
-The discount's will be available for limited time only on pre-orders.
-
-| Type                                                              | Free              | Premium - Hobbyist / Per user                            | Premium - Commercial / Per user                            |
-|-------------------------------------------------------------------|-------------------|----------------------------------------------------------|------------------------------------------------------------|
-| **Support open-source development**                               | 👍️                 | 😎                                                        | 🚀                                                          |
-| **Priority support** - (prioritize your feature requests, issues) | community support | ✅                                                        | ✅                                                          |
-| **Lifetime license** (one-time  purchase)                         | 👍️                 | ✅                                                        | ✅                                                          |
-| **Early access** to upcoming features                             | ❌                 | ✅                                                        | ✅                                                          |
-| **Downloadable Electron App** (upcoming)                          | ❌                 | ✅                                                        | ✅                                                          |
-| **Premium widgets**(tabbed widget, scroll widget etc)                           | ❌                 | ✅                                                        | ✅                                                          |
-| **Run Preview live**(upcoming)                                    | ❌                 | ✅                                                        | ✅                                                          |
-| **Save and Load UI files**                            | ❌                 | ✅                                                        | ✅                                                          |
-| **Load 3rd party plugins locally**                                | ❌                 | ✅                                                        | ✅                                                          |
-| **Dark theme**                                         | ❌                 | ✅                                                        | ✅                                                          |
-| **Commercial Use**                                                | ❌                 | ❌                                                        | ✅                                                          |
-| **Support for PyQt/PySide frameworks** (upcoming)                 | ❌                 | ❌                                                        | ✅                                                          |
-| **More upcoming features and support**                            | ❓️                 | ✅                                                        | ✅                                                          |
-| **Price**                                                         | -                 | ~~$129~~ **$29** (save 77.52% for limited time on pre-order) | ~~180~~ **$49** (Save 72.78% for a limited time on pre-orders) |
-| order now!                                                    |                   | [Get license](https://about.pyuibuilder.com)                                          | [Get license](https://about.pyuibuilder.com)                                            |
-
-## Newsletter
-
-Join the free newsletter to know about upcoming updates, learn how I built this tool and more about open-source.
-
-[Join free newsletter](https://paulfreeman.substack.com/subscribe?utm_source=Github-Pybuilder)
-
-#### Keep yourself updated
-
-To keep up with the latest developments considering starting ⭐️ this repo
-
-## Tested on
-
-Depending on whether your Browser supports native HTML drag and drop, it may work differently.
-I haven't tested on Safari, since I don't have a Macbook, feel free to let me know if it works.
-
-- [x] Chrome
-- [x] Edge
-- [x] FireFox
-- [ ] Safari (Not tested on safari)
+- 📺 [YouTube playlist](https://youtube.com/playlist?list=PL0VamwghCfX-KXtGKGLak-C_-Jcx_eOiK&si=vnVr8vdU_JkIEL2f)
+- 📝 [Build a sign-up form with PyUiBuilder](https://medium.com/python-in-plain-english/create-tkinter-guis-using-tkinter-gui-builder-pyuibuilder-a7422489c55e)
+- 📖 [Docs](https://docs.pyuibuilder.com/) · [About](https://about.pyuibuilder.com) · [Python GUI builder](https://pyuibuilder.com/python-gui-builder)
+- 💬 [Discord](https://discord.gg/dHXjrrCA7G)
+- 📬 [Newsletter](https://paulfreeman.substack.com/subscribe?utm_source=Github-Pybuilder)
 
 ## FAQ
 
+<details>
+<summary><b>Why use a GUI builder?</b></summary>
 
-1. **Why do I need a GUI builder?**
-    
-    **A.** GUI builders assist you quickly create GUI without learning too much about GUI frameworks. It can also help you quickly prototype and see things visually. 
+You can see your app as you build it and get working code without learning every detail of a GUI framework. It's great for quick prototypes too.
+</details>
 
-2. **Do I need to purchase a license to use this?**
+<details>
+<summary><b>Do I need to pay?</b></summary>
 
-   **A.** Webbased editor will remain free to use. To support open-source development, If you want a downloadable exe for local development and additional features, you'll need to purchase license based on your needs (hobbiest / commercial)
+No. The web editor stays free. The license is for the desktop app and premium features.
+</details>
 
-3. **How does this compare to other UI builders?**
+<details>
+<summary><b>How is it different from other GUI builders?</b></summary>
 
-   **A.** 
-   * Most GUI builders out there are framework specific, this UI Builder tool is framework independent.
+- It works with several frameworks, not just one.
+- It outputs plain Python, not XML, so the code is easy to read and change later.
+- It supports third-party widget libraries.
+</details>
 
-   * This outputs code in Python, not in XML or other formats which can be hard to debug. So its easier to modify even after downloading the code.
+<details>
+<summary><b>Why doesn't the builder look exactly like Tkinter?</b></summary>
 
-   * Support for 3rd party UI libraries. Many GUI builders don't come with support for 3rd party libraries. 
+Tkinter looks different on every OS, so the builder uses one common look. The desktop app's live preview shows your real app.
+</details>
 
-4. **Why doesn't the theme of the GUI builder match the theme of Tkinter?**
-   
-   **A.** Tkinter is a OS-dependent library, so it would render differently on different OS. Having a common UI the the GUI builder makes it simpler for development. 
-   
-   If you want a live preview before generating the code you can get a premium license and you'll be notified when that feature releases.
+<details>
+<summary><b>Which browsers does it work in?</b></summary>
 
-## License Information
-
-To support development of this project, license differ depending on the usecase.
-
-#### Web-based Editor
-* All code generated by the builder tools  are licensed under MIT and can be used commercially
-
-#### Electron App - Hobbyist License
-This is meant for students and hobbyist
-* All code generated by the builder tools are free to use for non-commercial purposes. If you are using 
-  this for a startup or your business you'll need to get a business license.
-
-#### Electron App - Commercial License
-This is meant for business usecases, you can use the code even for commercial use.
-* All code generated by the builder tools are free to use for commercial and non-commercial purposes. If you are using this for a startup or your business you'll need to get a commercial license.
+Chrome, Edge and Firefox are tested. Safari should work but hasn't been fully tested.
+</details>
 
 ## Contributing
-To run it locally you'll need to add .env-cmdrc.json with the following in it. This file should be in the root directory
+
+To run it locally, add a `.env-cmdrc.json` file to the root folder:
 
 ```json
 {
-    "development":{
-        "REACT_APP_ANALYTICS_SCRIPT_ID": ""
-    },
-
-    "production":{
-        "REACT_APP_ANALYTICS_SCRIPT_ID": ""
-
-    }
+  "development": { "REACT_APP_ANALYTICS_SCRIPT_ID": "" },
+  "production":  { "REACT_APP_ANALYTICS_SCRIPT_ID": "" }
 }
 ```
 
-For contributing read [here](./CONTRIBUTING.md)
+Then read [CONTRIBUTING.md](./CONTRIBUTING.md).
 
+## Support the project
 
-## Some of my other open-source
+I'm Paul, and I build PyUiBuilder on my own, from design to code to support.
+If it helps you, a [license](https://about.pyuibuilder.com/#pricing) or a ⭐ on this repo really helps. Thank you!
 
-* [Awesome Landing pages](https://github.com/PaulleDemon/awesome-landing-pages)
-* [Hover Preview](https://github.com/PaulleDemon/Hover-Preview)
-* [Font Tester](https://github.com/PaulleDemon/font-tester-chrome)
-* [Django SaaS Boilerplate](https://github.com/PaulleDemon/Django-SAAS-Boilerplate)
+**More of my open source:**
+[Awesome Landing Pages](https://github.com/PaulleDemon/awesome-landing-pages) ·
+[Hover Preview](https://github.com/PaulleDemon/Hover-Preview) ·
+[Font Tester](https://github.com/PaulleDemon/font-tester-chrome) ·
+[Django SaaS Boilerplate](https://github.com/PaulleDemon/Django-SAAS-Boilerplate)
 
-
-## Author
-* Paul
-* Github: PaulleDemon
+Made by [Paul](https://github.com/PaulleDemon)
