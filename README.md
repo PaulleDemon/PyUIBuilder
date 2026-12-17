@@ -5,7 +5,7 @@
 <h1 align="center">PyUiBuilder</h1>
 
 <p align="center">
-  <b>Build Python GUIs like Canva.</b><br>
+  <b>Build Python GUIs like Canva - A Drag and Drop GUI builder for Python</b><br>
   Drag and drop a design, get clean Python code for Tkinter, CustomTkinter or PySide.
 </p>
 
