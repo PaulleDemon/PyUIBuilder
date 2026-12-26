@@ -13,7 +13,8 @@
   <a href="https://pyuibuilder.com"><b>Try it free</b></a> ·
   <a href="https://docs.pyuibuilder.com/">Docs</a> ·
   <a href="https://pyuibuilder.com/script-to-gui">Script to GUI</a> ·
-  <a href="https://about.pyuibuilder.com/#pricing">Get the desktop app</a> ·
+  <a href="https://about.pyuibuilder.com/">Get Pyuibuilder desktop app</a> ·
+  <a href="https://about.pyuibuilder.com/vscode-python-gui-designer/">Pyuibuilder Vscode extension</a> ·
   <a href="https://discord.gg/dHXjrrCA7G">Discord</a>
 </p>
 
@@ -162,7 +163,8 @@ The web editor is free. A one-time license unlocks the desktop app and the premi
 ## Learn more
 
 - 📺 [YouTube playlist](https://youtube.com/playlist?list=PL0VamwghCfX-KXtGKGLak-C_-Jcx_eOiK&si=vnVr8vdU_JkIEL2f)
-- 📝 [Build a sign-up form with PyUiBuilder](https://medium.com/python-in-plain-english/create-tkinter-guis-using-tkinter-gui-builder-pyuibuilder-a7422489c55e)
+- 📺 [Pyuibuilder Python Tutorials](https://about.pyuibuilder.com/pyuibuilder-tutorials/)
+- 📝 [Pyuibuilder blogs](https://pyuibuilder.com/blog/)
 - 📖 [Docs](https://docs.pyuibuilder.com/) · [About](https://about.pyuibuilder.com) · [Python GUI builder](https://pyuibuilder.com/python-gui-builder)
 - 💬 [Discord](https://discord.gg/dHXjrrCA7G)
 - 📬 [Newsletter](https://paulfreeman.substack.com/subscribe?utm_source=Github-Pybuilder)
